@@ -64,6 +64,7 @@ SSC-SKILLS/
 | 技能名称 (Skill) | 所属目录 (Directory) | 功能简介 (Description) | 状态 (Status) |
 | :--- | :--- | :--- | :---: |
 | `cn-medical-doc-spec` | [`./cn-medical-doc-spec/`](./cn-medical-doc-spec/) | 中文医学科研文档规划思路（期刊综述/论著、临床计划书/伦理方案、2026 NSFC 本子）与 Word (`.docx`) 出版级排版规范叠加层 | 🟢 维护中 |
+| `architect-skills` | [`./architect-skills/`](./architect-skills/) | 全局 3D 医学分割架构设计：阶段内部落点（C1）、算子-机制保真（C2）、方程级防护（C3）、实时文献/API 学习与 Codex ARIS 复核（C4） | 🟢 维护中 |
 | *待添加...* | `-` | *等待录入更多精彩技能* | 🚧 规划中 |
 
 ---
