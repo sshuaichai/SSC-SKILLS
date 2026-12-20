@@ -65,6 +65,7 @@ SSC-SKILLS/
 | :--- | :--- | :--- | :---: |
 | `cn-medical-doc-spec` | [`./cn-medical-doc-spec/`](./cn-medical-doc-spec/) | 中文医学科研文档规划思路（期刊综述/论著、临床计划书/伦理方案、2026 NSFC 本子）与 Word (`.docx`) 出版级排版规范叠加层 | 🟢 维护中 |
 | `architect-skills` | [`./architect-skills/`](./architect-skills/) | 全局 3D 医学分割架构设计：阶段内部落点（C1）、算子-机制保真（C2）、方程级防护（C3）、实时文献/API 学习与 Codex ARIS 复核（C4） | 🟢 维护中 |
+| `journal-figure-layout` | [`./journal-figure-layout/`](./journal-figure-layout/) | Nature / Science / Cell / NEJM / CCF-A 科研期刊作图标准（183/89 mm 矢量导出、Times New Roman 纯黑规范、默认一图多义子图库、CPU VTK 3D 渲染与 Matplotlib 套件） | 🟢 维护中 |
 | *待添加...* | `-` | *等待录入更多精彩技能* | 🚧 规划中 |
 
 ---
